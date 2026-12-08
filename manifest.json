@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "snapshotId": "ba55e9c0745bec6005b4e336cd8aaa6c10aa591cc68efa337792bba29d4b5a8b",
+  "snapshotId": "e3b756b390f03e23ccf27ddb88d094fb85cd385d7ce09abf9e8ce155da8805b9",
   "publicDataPolicy": "daily-aggregates-only-v1",
-  "generatedAt": "2026-12-07T02:28:33.470Z",
+  "generatedAt": "2026-12-08T04:17:09.807Z",
   "source": "github",
   "username": "Ayushgupta7398",
   "sourceCommit": "c5bf26383d6388d35d42c7e37da1b6af900f6f2f",
-  "workflowRun": "47735836005",
+  "workflowRun": "47985357869",
   "calendarDays": 365,
-  "rangeStart": "2025-12-08",
-  "rangeEnd": "2026-12-07",
+  "rangeStart": "2025-12-09",
+  "rangeEnd": "2026-12-08",
   "currentDayPartial": true,
   "ranges": {
     "30": {
       "total": 9,
-      "startDate": "2026-11-08",
-      "endDate": "2026-12-07"
+      "startDate": "2026-11-09",
+      "endDate": "2026-12-08"
     },
     "90": {
       "total": 13,
-      "startDate": "2026-09-09",
-      "endDate": "2026-12-07"
+      "startDate": "2026-09-10",
+      "endDate": "2026-12-08"
     },
     "365": {
       "total": 120,
-      "startDate": "2025-12-08",
-      "endDate": "2026-12-07"
+      "startDate": "2025-12-09",
+      "endDate": "2026-12-08"
     }
   },
   "assets": {
     "index.html": {
-      "bytes": 41728,
-      "sha256": "f0f0903fae22cbb94bdfc5810074beaef10acd3b6b463cf732af7bc628bccb7b"
+      "bytes": 41730,
+      "sha256": "9aa4f896f39f3780c770b5c36b37ae4f378874976fc2ba7455b642398ea54a79"
     },
     "activity-30d.svg": {
-      "bytes": 4779,
-      "sha256": "fbfc46abe66440bb467ad4a897110a1bf6c5ff8adf2453f0d1ba03486d2dd68c"
+      "bytes": 4780,
+      "sha256": "a04c2fe0203b94860c01ae4641525532eaa80f9aae73c6f751496c654987359a"
     },
     "activity-90d.svg": {
       "bytes": 7800,
-      "sha256": "569b48994b0572ecc395b4a2e34ad376005788e2189e22a3e9062b2a851e49df"
+      "sha256": "03e45d121ddb1f5a596ab122efb91eba00e186999ac556c8afa9ba88d7bda85f"
     },
     "activity-365d.svg": {
-      "bytes": 23689,
-      "sha256": "ae098740330551eb30a9a1c84c50ab02eca0e1643d49e21982f1d811cd8b766e"
+      "bytes": 23683,
+      "sha256": "b5772b911a1a566075cc03552153aab7b8b9932637c47b5e34e3c2288ebc72d7"
     }
   }
 }
